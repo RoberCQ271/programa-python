@@ -106,3 +106,4 @@ if __name__ == "__main__":
         mostrar_registro(nombre, total, promedio, clasificacion)
 
     print("-" * 50)
+    print("-" * 50)
